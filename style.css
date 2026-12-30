@@ -1,0 +1,305 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg,#100b18,#241333,#100b18);
+    color:#f5eafa;
+    font-family: Georgia,serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.contenedor{
+    width: 100%;
+    max-width: 450px;
+    padding: 35px 25px;
+    
+    text-align: center;
+
+    background: rgba(55,32,72,0.45);
+    border: 1px solid #a879c5;
+    border-radius: 20px;
+
+    box-shadow: 0 0 30px rgba(168,121,197,0.2);
+}
+
+h1{
+    color: #dfb9f5;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+p{
+    color: #e8d9ef;
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+button{
+    background: #80529b;
+    color: white;
+
+    border: none;
+    border-radius: 12px;
+
+    padding: 14px 25px;
+    font-size: 16px;
+    font-family: Georgia,serif;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #a879c5;
+    transform: scale(1.05);
+}
+
+.oculto{
+    display: none;
+}
+
+#carta1{
+    max-width: 550px;
+    text-align: left;
+}
+
+#carta1 h1{
+    text-align: center;
+}
+
+#carta1 p{
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* FONDO ESTRELLADO */
+
+body {
+    background:
+        radial-gradient(circle at 15% 20%, #513267 0%, transparent 30%),
+        radial-gradient(circle at 85% 80%, #39204e 0%, transparent 35%),
+        linear-gradient(135deg, #0c0812, #1b1027, #100a19);
+
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+/* CONTENEDORES */
+
+.contenedor {
+    background: rgba(35, 20, 48, 0.82);
+    border: 1px solid rgba(202, 160, 235, 0.65);
+
+    box-shadow:
+        0 0 20px rgba(174, 120, 214, 0.12),
+        0 0 50px rgba(130, 75, 170, 0.08);
+
+    backdrop-filter: blur(8px);
+
+    animation: aparecer 0.8s ease;
+}
+
+/* TITULOS */
+
+h1 {
+    color: #e6c5ff;
+    text-shadow: 0 0 15px rgba(202, 160, 235, 0.4);
+}
+
+/* BOTONES */
+
+button {
+    background: linear-gradient(135deg, #70458b, #9b70b5);
+    box-shadow: 0 0 15px rgba(174, 120, 214, 0.2);
+}
+
+button:hover {
+    box-shadow: 0 0 22px rgba(202, 160, 235, 0.5);
+}
+
+/* ANIMACION DE ENTRADA */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* LECTURA EN CELULAR */
+
+@media (max-width: 480px) {
+
+    .contenedor {
+        padding: 28px 20px;
+        border-radius: 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    #carta1 p,
+    #carta2 p,
+    #carta3 p,
+    #carta4 p {
+        font-size: 16px;
+        line-height: 1.85;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+    }
+
+}
+
+/* DECORACION CELESTIAL */
+
+body {
+    position: relative;
+    min-height: 100vh;
+}
+
+/* ESTRELLITAS */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background-image:
+        radial-gradient(2px 2px at 10% 20%, #ffffff 80%, transparent),
+        radial-gradient(2px 2px at 25% 70%, #d9baff 80%, transparent),
+        radial-gradient(2px 2px at 75% 15%, #ffffff 80%, transparent),
+        radial-gradient(3px 3px at 90% 60%, #d9baff 80%, transparent),
+        radial-gradient(2px 2px at 50% 85%, #ffffff 80%, transparent),
+        radial-gradient(2px 2px at 65% 40%, #ffffff 80%, transparent);
+
+    background-size: 350px 350px;
+    animation: brillar 4s ease-in-out infinite alternate;
+}
+
+@keyframes brillar {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* LUNA */
+
+body::after {
+    content: "☾";
+    position: fixed;
+    top: 35px;
+    right: 55px;
+    font-size: 75px;
+    color: #ead5ff;
+    text-shadow: 0 0 25px #b879ff;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* TARJETA DE BIENVENIDA */
+
+.contenedor {
+    position: relative;
+    z-index: 1;
+}
+
+/* BOTONES */
+
+button {
+    background: linear-gradient(135deg, #76508f, #b18bd0);
+    color: #ffffff;
+    border: 1px solid #d9baff;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #9870b5, #c49be5);
+    box-shadow: 0 0 20px #b879ff;
+}
+
+/* CELULAR */
+
+@media (max-width: 480px) {
+    body::after {
+        top: 15px;
+        right: 20px;
+        font-size: 50px;
+    }
+}
+
+.sobre {
+    font-size: 75px;
+    margin: 20px auto;
+    text-align: center;
+    animation: flotar 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 12px #c99aff);
+}
+
+@keyframes flotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* ADAPTACION PARA CELULARES */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .contenedor {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        margin: 35px auto;
+        padding: 25px 18px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+}
